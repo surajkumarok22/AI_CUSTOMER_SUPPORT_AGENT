@@ -1,0 +1,266 @@
+Q: How can I open a bank account?
+A: You can open a bank account by visiting the nearest branch or applying online through the bank's website.
+Q: How to reset my banking password?
+A: Click on 'Forgot Password' on the login page and follow the instructions.
+Q: What payment methods are accepted?
+A: We accept credit cards, debit cards, UPI, and net banking.
+Q: What is the interest of taking home loan?
+A: Depends on time location and amount, minimum interest is 5% annual.
+Q: How can i open business account?
+A: you need to visit Branch with primary documents and you need a GSt number
+Q: What is the interest rate given to customer on fixed deposit?
+A: 7% annual
+Q: Are you providing home loan?
+A: yes, we are providing home loan at minimum rate of interest
+Q: How can I check my account balance?
+A: You can check your balance via mobile banking, ATM, or SMS service.
+Q: How do I apply for a debit card?
+A: You can apply through your bank branch or online banking portal.
+Q: What documents are required to open a savings account?
+A: You need ID proof, address proof, and passport-size photos.
+Q: How can I activate my ATM card?
+A: Activate it through an ATM or mobile banking app.
+Q: What is minimum balance requirement?
+A: It depends on the bank and type of account.
+Q: How to transfer money online?
+A: Use net banking, UPI, or mobile banking apps.
+Q: What is UPI?
+A: UPI is a real-time payment system for instant money transfer.
+Q: How can I block my lost ATM card?
+A: Call customer care or use mobile banking to block it.
+Q: What is net banking?
+A: It is an online platform to access banking services.
+Q: How can I update my mobile number?
+A: Visit branch or update through net banking.
+Q: How to apply for a credit card?
+A: Apply online or visit the bank branch.
+Q: What is a current account?
+A: It is a bank account mainly for businesses.
+Q: How to close a bank account?
+A: Submit a closure form at the branch.
+Q: What is IFSC code?
+A: It is a unique code for bank branch identification.
+Q: What is NEFT?
+A: A system for transferring funds between banks.
+Q: What is RTGS?
+A: A real-time high-value fund transfer system.
+Q: How long does NEFT take?
+A: Usually within a few hours.
+Q: What is IMPS?
+A: Instant money transfer system available 24/7.
+Q: Can I open account online?
+A: Yes, many banks provide online account opening.
+Q: What is KYC?
+A: Know Your Customer verification process.
+Q: How to complete KYC?
+A: Submit identity and address proof.
+Q: What is overdraft facility?
+A: It allows you to withdraw more than your balance.
+Q: What is cheque bounce?
+A: When cheque cannot be processed due to insufficient funds.
+Q: How to get cheque book?
+A: Request via bank or net banking.
+Q: What is bank statement?
+A: Record of all transactions in your account.
+Q: How to download bank statement?
+A: Use net banking or mobile app.
+Q: What is EMI?
+A: Equated Monthly Installment for loans.
+Q: How to apply for personal loan?
+A: Apply online or visit bank branch.
+Q: What is loan tenure?
+A: Duration of loan repayment.
+Q: How to prepay loan?
+A: Pay extra amount through bank.
+Q: What is credit score?
+A: A number showing your creditworthiness.
+Q: How to improve credit score?
+A: Pay bills on time and reduce debt.
+Q: What is internet banking password?
+A: A secure login password.
+Q: How to change password?
+A: Go to settings in net banking.
+Q: What is OTP?
+A: One-time password for verification.
+Q: What is mobile banking?
+A: Banking through mobile app.
+Q: How to register mobile banking?
+A: Use bank app or visit branch.
+Q: What is savings account?
+A: Account for saving money.
+Q: What is interest rate?
+A: Percentage earned on deposits or paid on loans.
+Q: How is interest calculated?
+A: Based on principal and rate over time.
+Q: What is fixed deposit?
+A: Investment with fixed interest for a period.
+Q: How to open FD?
+A: Use net banking or visit branch.
+Q: What is recurring deposit?
+A: Monthly savings investment.
+Q: How to break FD?
+A: Request through bank.
+Q: What is ATM withdrawal limit?
+A: Depends on bank policy.
+Q: How to increase ATM limit?
+A: Request via bank.
+Q: What is debit card?
+A: Card linked to your account.
+Q: What is credit card?
+A: Card that allows borrowing money.
+Q: How to pay credit card bill?
+A: Use net banking or UPI.
+Q: What happens if I miss payment?
+A: Penalty and interest applied.
+Q: How to update email?
+A: Through net banking
+
+Q: What is bank branch?
+A: Physical office
+
+Q: What is locker facility?
+A: Safe storage service
+
+Q: How to apply locker?
+A: Visit branch
+
+Q: What is joint account?
+A: Account with two holders
+
+Q: How to add nominee?
+A: Submit form
+
+Q: What is nominee?
+A: Person who gets funds
+
+Q: What is balance transfer?
+A: Move loan to another bank
+
+Q: What is service charge?
+A: Fee by bank
+
+Q: How to avoid charges?
+A: Maintain minimum balance
+
+Q: What is ECS?
+A: Auto debit system
+
+Q: What is standing instruction?
+A: Automatic payment setup
+
+Q: What is passbook?
+A: Printed transaction record
+
+Q: How to update passbook?
+A: At branch
+
+Q: What is mobile alert?
+A: SMS notification
+
+Q: How to enable SMS alert?
+A: Register mobile
+
+Q: What is loan interest?
+A: Cost of borrowing
+
+Q: What is collateral?
+A: Asset pledged
+
+Q: What is secured loan?
+A: Loan with security
+
+Q: What is unsecured loan?
+A: Loan without security
+
+Q: What is digital wallet?
+A: Online money storage
+
+Q: What is bank holiday?
+A: Non-working day
+
+Q: What is forex?
+A: Foreign exchange
+
+Q: How to exchange currency?
+A: Visit bank
+
+Q: What is SWIFT code?
+A: International bank code
+
+Q: What is account number?
+A: Unique ID
+
+Q: What is transaction ID?
+A: Unique transfer reference
+
+Q: What is fund transfer limit?
+A: Max transfer allowed
+
+Q: What is account freeze?
+A: Temporary block
+
+Q: How to unfreeze account?
+A: Visit branch
+
+Q: What is bank fraud?
+A: Unauthorized transaction
+
+Q: How to report fraud?
+A: Contact bank immediately
+
+Q: What is phishing?
+A: Fake attempt to steal data
+
+Q: How to stay safe online?
+A: Don't share OTP
+
+Q: What is loan EMI calculator?
+A: Tool for EMI
+
+Q: What is balance enquiry number?
+A: Toll-free number
+
+Q: What is bank app?
+A: Mobile banking app
+
+Q: What is QR payment?
+A: Scan and pay
+
+Q: What is contactless payment?
+A: Tap to pay
+
+Q: What is virtual card?
+A: Online card
+
+Q: How to generate PIN?
+A: ATM or app
+
+Q: What is card expiry?
+A: Validity period
+
+Q: What is recharge via bank?
+A: Pay bills online
+
+Q: What is auto debit?
+A: Automatic deduction
+
+Q: What is net banking ID?
+A: Login username
+
+Q: What is bank merger?
+A: Two banks combine
+
+Q: What is micro ATM?
+A: Small ATM device
+
+Q: What is Jan Dhan account?
+A: Govt savings account
+
+Q: What is loan default?
+A: Failure to pay
+
+Q: What is bank helpline?
+A: Customer support number
+
+Q: How to change password?
+A: Go to settings in net bankingh
